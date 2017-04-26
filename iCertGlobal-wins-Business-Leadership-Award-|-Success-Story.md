@@ -1,6 +1,6 @@
 # An award – for the Accomplishment
 
-**iCertGlobal was back in the news bagging their second award in the year.**
+[iCertGlobal](https://www.icertglobal.com) was back in the news bagging their second award in the year
   
 During the **International Achievers Summit, 2017, **convened last week, iCertGlobal was awarded **the Business Leadership** for their outstanding contribution towards progress and development in the educational segment.  The selection committee for the award included the Chairman-ASEAN Affairs, Thailand, President-IB Alliance, Russia, Vice-Chairman, Indo-American of Commerce (IACC).  iCertGlobal emerged as the winner after a close scrutiny in terms of  excellence in commitment,  market strategy, business potential, financial stability,  innovation and leadership outclassing its peers and rivals.
 
